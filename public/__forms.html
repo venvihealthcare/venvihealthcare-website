@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Forms</title></head>
+  <body>
+    <!-- Netlify reads this file at deploy time to register the "enquiry" form.
+         Field names must match src/components/contact-details/contact-details-form.tsx -->
+    <form name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="enquiry">
+      <input name="bot-field">
+      <input name="subject">
+      <input name="name">
+      <input name="organization">
+      <select name="role"><option>Hospital</option><option>Distributor</option><option>Medical Tourism Partner</option><option>Patient Inquiry</option></select>
+      <input type="email" name="email">
+      <input type="tel" name="phone">
+      <select name="interest"><option>Medical Tourism</option><option>Critical Care</option><option>Biosimilars</option><option>Oncology</option><option>Medical Devices</option><option>Hospital Supplies</option></select>
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>

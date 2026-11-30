@@ -1,0 +1,7 @@
+html:has( .site-template ) {
+  font-size: max( var( --base-font-size ), calc( 16px + 6.4 * ( 100vw - 1440px ) / 1440 ) );
+}
+
+.site-template-wide-room .split-block-photo > div {
+  border-radius: 18px;
+}

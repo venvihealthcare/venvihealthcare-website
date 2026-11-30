@@ -1,0 +1,21 @@
+.emblem-band-sun {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: emblem-band-breath 8s ease-in-out infinite;
+}
+
+@keyframes emblem-band-breath {
+  0%,
+  100% {
+    scale: 0.88;
+  }
+  50% {
+    scale: 1.08;
+  }
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+  .emblem-band-sun {
+    animation: none;
+  }
+}
