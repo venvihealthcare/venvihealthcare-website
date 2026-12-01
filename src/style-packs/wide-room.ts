@@ -40,9 +40,9 @@ export const wideRoom: SitePack = {
     "basePx": 16,
     "maxPageWidth": "1440px",
     "roles": {
-      "heading": { "family": "Apfel Grotezk", "url": null, "weight": 500, "lineHeight": "1.04em", "letterSpacing": "-0.03em", "textTransform": "none" },
+      "heading": { "family": "Apfel Grotezk", "url": null, "weight": 400, "lineHeight": "1.04em", "letterSpacing": "-0.03em", "textTransform": "none" },
       "body": { "family": "Apfel Grotezk", "url": null, "weight": 400, "lineHeight": "1.45em", "letterSpacing": "0em", "textTransform": "none" },
-      "meta": { "family": "Apfel Grotezk", "url": null, "weight": 500, "lineHeight": "1.3em", "letterSpacing": "0.08em", "textTransform": "uppercase" }
+      "meta": { "family": "Apfel Grotezk", "url": null, "weight": 400, "lineHeight": "1.3em", "letterSpacing": "0.08em", "textTransform": "uppercase" }
     },
     "scale": {
       "heading1": 5.4,
